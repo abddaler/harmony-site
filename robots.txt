@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /teacher/
 
 Sitemap: https://harmonyvocal.uz/sitemap.xml
