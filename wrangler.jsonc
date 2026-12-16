@@ -3,6 +3,12 @@
   // Только статика из ./public, без серверного кода.
   "name": "harmony-site",
   "compatibility_date": "2026-12-01",
+  // Домен привязывается отсюда, а не кнопкой в панели: при деплое он
+  // заводится сам. Поддомен app (тренажёр) — другой воркер, его это не касается.
+  "routes": [
+    { "pattern": "harmonyvocal.uz", "custom_domain": true },
+    { "pattern": "www.harmonyvocal.uz", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
